@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Local Stream Studio
 
 ik wil een eigen netflix/plex maken en ik wil het een site word die met lokale bestanden werkt met redelijk aantal opties vind nu een goede ui deisgn
@@ -18,3 +19,6 @@ cd <repository-name>
 npm i
 npm run dev
 ```
+=======
+# streamify-new
+>>>>>>> 9f30ed940e5b9a5197b78428c5affa2afc0ddc37
