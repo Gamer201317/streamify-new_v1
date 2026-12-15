@@ -1,0 +1,55 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "bionic/qwen3-14b",
+  "default_agent": "architect",
+  "providers": {
+    "bionic": {
+      "name": "Bionic",
+      "package": "@opencode/ai/providers/openai-compatible",
+      "settings": {
+        "baseURL": "http://127.0.0.1:1235/v1",
+        "apiKey": "bionic"
+      },
+      "models": {
+        "qwen3-14b": {
+          "name": "Qwen3 14B",
+          "modelID": "qwen3-14b",
+          "capabilities": {
+            "tools": true
+          },
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        },
+        "qwen2.5-coder-14b-instruct": {
+          "name": "Qwen2.5 Coder 14B Instruct (no tool calling)",
+          "modelID": "qwen2.5-coder-14b-instruct",
+          "limit": {
+            "context": 32768,
+            "output": 8192
+          }
+        }
+      }
+    }
+  },
+  "agents": {
+    "architect": {
+      "description": "Understands user requests and delegates implementation to the Builder.",
+      "mode": "primary",
+      "model": "bionic/qwen3-14b",
+      "permissions": [
+        {
+          "action": "subagent",
+          "resource": "builder",
+          "effect": "allow"
+        }
+      ]
+    },
+    "builder": {
+      "description": "Implements software changes directly in the project.",
+      "mode": "subagent",
+      "model": "bionic/qwen3-14b"
+    }
+  }
+}
