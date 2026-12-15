@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Streamify">
+  <rect width="512" height="512" rx="115" fill="#090706"/>
+  <path d="M204.4 164.84 L204.4 347.16 L355.76 256 Z"
+        fill="#FF863B" stroke="#FF863B" stroke-width="32" stroke-linejoin="round"/>
+  <circle cx="381.12" cy="355.9" r="26" fill="#FF863B"/>
+</svg>
