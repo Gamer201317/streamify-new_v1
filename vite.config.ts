@@ -9,12 +9,15 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 
 
+// vite.config.ts
 import { defineConfig } from 'vite';
+import vue from '@vitejs/plugin-vue';
 
 export default defineConfig({
-  tanstackStart: {
-    // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
-    // nitro/vite builds from this
-    server: { entry: "server" },
+  plugins: [vue()],
+  build: {
+    rollupOptions: {
+      input: './src/router.tsx', // ✅ Must match your actual entry file
+    },
   },
 });
