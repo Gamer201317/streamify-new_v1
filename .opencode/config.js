@@ -1,0 +1,1 @@
+"experimental": {"subagent_depth": 5}
